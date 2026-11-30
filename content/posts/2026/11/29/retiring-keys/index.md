@@ -8,6 +8,10 @@ tags:
   - security
   - programming
   - infrastructure
+syndication:
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/app.bsky.feed.post/3n3gqr2vs22ts
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/site.standard.document/3n3gqr2vs22ts
+  - https://fosstodon.org/@hacdias/117698671668206793
 ---
 
 Recently, I added support for keys stored in an <abbr title="Hardware Security Module">HSM</abbr> or a vault at work. Before that, we only had software keys, encrypted at rest in our database. With an HSM, costs are higher, which means that properly retiring and destroying a key when it is no longer necessary becomes much more important.
