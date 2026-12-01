@@ -1,5 +1,5 @@
 ---
-title: "Recently in November '26"
+title: Recently in November '26
 date: 2026-12-01T10:39:09+01:00
 categories:
   - writings
@@ -9,6 +9,10 @@ tags:
   - entertainment
   - work
   - health
+syndication:
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/app.bsky.feed.post/3n3lxa7aee2ts
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/site.standard.document/3n3lxa7aee2ts
+  - https://fosstodon.org/@hacdias/117710401765911350
 ---
 
 November has now come to an end, and the last month of the year has now started. Yeey! This year is coming to an end so fast, and it has been packed with so many different events. But oh, well, that reflection should happen at the end of the year, not yet. Let's do a quick recap of this past month!
