@@ -88,7 +88,7 @@
     {
       "title": "James",
       "site": "https://jamesg.blog/",
-      "feed": "https://granary.io/url?input=html\u0026output=rss\u0026url=https%3A%2F%2Fjamesg.blog"
+      "feed": "https://granary.io/url?input=html&output=rss&url=https%3A%2F%2Fjamesg.blog"
     },
     {
       "title": "Jamie Tanna",
@@ -119,6 +119,11 @@
       "title": "Kev Quirk",
       "site": "https://kevquirk.com",
       "feed": "https://kevquirk.com/feed"
+    },
+    {
+      "title": "Lazybear",
+      "site": "https://lazybea.rs/",
+      "feed": "https://lazybea.rs/feed/index.xml"
     },
     {
       "title": "Luke Wild",

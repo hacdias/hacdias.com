@@ -29,6 +29,7 @@
       <outline xmlUrl="https://blog.jim-nielsen.com/feed.xml" text="Jim Nielsen" htmlUrl="https://blog.jim-nielsen.com" type="rss"></outline>
       <outline xmlUrl="https://jvns.ca/atom.xml" text="Julia Evans" htmlUrl="http://jvns.ca" type="rss"></outline>
       <outline xmlUrl="https://kevquirk.com/feed" text="Kev Quirk" htmlUrl="https://kevquirk.com" type="rss"></outline>
+      <outline xmlUrl="https://lazybea.rs/feed/index.xml" text="Lazybear" htmlUrl="https://lazybea.rs/" type="rss"></outline>
       <outline xmlUrl="https://www.lkhrs.com/index.xml" text="Luke Wild" htmlUrl="https://www.lkhrs.com/" type="rss"></outline>
       <outline xmlUrl="https://manuelmoreale.com/feed/rss" text="Manuel Moreale" htmlUrl="https://manuelmoreale.com" type="rss"></outline>
       <outline xmlUrl="https://mew.tv/feeds/news.atom" text="Martin Frederic" htmlUrl="https://mew.tv/" type="rss"></outline>

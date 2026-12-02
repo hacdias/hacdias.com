@@ -1,5 +1,18 @@
 [
   {
+    "name": "Cool Cat",
+    "origin": "Cocatrel Cooperative, Três Pontas, Sul de Minas, Brazil",
+    "roast": "Medium",
+    "process": "Natural",
+    "variety": "Catuaí",
+    "roaster": {
+      "name": "Sprout Coffee Roasters",
+      "location": "Eindhoven, NL",
+      "website": "https://sproutcoffeeroasters.art/"
+    },
+    "date": "2026-12-01"
+  },
+  {
     "name": "The Forager",
     "origin": "Halo Beriti, Gedeb, Gedio, Ethiopia",
     "roast": "Medium",
@@ -10,6 +23,7 @@
       "location": "Eindhoven, NL",
       "website": "https://sproutcoffeeroasters.art/"
     },
+    "rating": 7,
     "date": "2026-11-10"
   },
   {
@@ -23,6 +37,7 @@
       "location": "Amsterdam, NL",
       "website": "https://www.dakcoffeeroasters.com/"
     },
+    "rating": 8,
     "date": "2026-10-29"
   },
   {
