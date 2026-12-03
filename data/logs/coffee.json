@@ -1,5 +1,30 @@
 [
   {
+    "name": "Arabica Roasted Butter",
+    "origin": "Cầu Đất, Đà Lạt, Vietnam",
+    "roast": "Roasted butter",
+    "process": "Natural",
+    "variety": "Arabica",
+    "roaster": {
+      "name": "Max Coffee",
+      "location": "",
+      "website": ""
+    },
+    "date": "2026-12-02"
+  },
+  {
+    "name": "Blue Highland",
+    "origin": "Đà Lạt, Lâm Đồng, Vietnam",
+    "roast": "Light/Medium",
+    "process": "Washed",
+    "roaster": {
+      "name": "Max Coffee",
+      "location": "",
+      "website": ""
+    },
+    "date": "2026-12-02"
+  },
+  {
     "name": "Cool Cat",
     "origin": "Cocatrel Cooperative, Três Pontas, Sul de Minas, Brazil",
     "roast": "Medium",
