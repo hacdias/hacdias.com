@@ -31,7 +31,7 @@ function addEmoji() {
     emoji = '🍞'
     title = `Happy All Saints' Day!`
   } else if (month === 12 && day === 5) {
-    emoji = '🍪'
+    emoji = '🎁'
     title = 'Prettige Sinterklaas!'
   } else if (month === 12 && day >= 20 && day <= 26) {
     emoji = '🎄'
