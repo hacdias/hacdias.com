@@ -7,6 +7,10 @@ tags:
   - housing
   - eindhoven
   - milestones
+syndication:
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/app.bsky.feed.post/3n3wgi6di22tb
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/site.standard.document/3n3wgi6di22tb
+  - https://fosstodon.org/@hacdias/117733982051158200
 ---
 
 In my latest [Recently](/2026/12/01/recently/) recap, I mentioned that Chris and I moved, and said that I wanted to write a brief post about it. That was a hint: we bought a home! We bought a two-floor apartment located on the ground and first floors of a 1950s building in Eindhoven.
