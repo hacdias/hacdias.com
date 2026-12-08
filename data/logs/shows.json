@@ -1,6 +1,12 @@
 [
   {
     "name": "Only Murders in the Building",
+    "season": 3,
+    "date": "2026-12-07T21:10:00+01:00",
+    "rating": 8
+  },
+  {
+    "name": "Only Murders in the Building",
     "season": 2,
     "date": "2026-12-03T17:11:00+01:00",
     "rating": 8
