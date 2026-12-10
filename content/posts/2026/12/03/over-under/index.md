@@ -6,6 +6,9 @@ categories:
 tags:
   - indieweb
   - personal website
+syndication:
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/app.bsky.feed.post/3n3qsmqqs22q2
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/site.standard.document/3n3qsmqqs22q2
 ---
 
 I was recently featured on the [Over/Under](https://lazybea.rs/overunder/) blog series from [Lazybear](https://lazybea.rs/), where bloggers give their opinions on whether a few topics are under- or overrated and answer a few intriguing questions. In this edition, I gave my opinion on E-Bikes, Hugo, Jurassic Park, Nginx, and Double Espresso.

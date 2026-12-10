@@ -9,6 +9,10 @@ tags:
   - identity
   - standards
   - browsers
+syndication:
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/app.bsky.feed.post/3n4as2kaa42q2
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/site.standard.document/3n4as2kaa42q2
+  - https://fosstodon.org/@hacdias/117757320400185854
 ---
 
 Today I want to tackle another more technical topic: QR codes and signing in. You've done this before: scanning a QR code to log in to Signal, or scanning a QR code to make a payment. You authenticate on one device, and the session ends up on another one. At work we've had a similar problem to solve, but with a sign-in service, like "Sign in with Google", where you present a credential from your wallet instead of typing a password.
@@ -29,7 +33,7 @@ One thing that none of these measures stops is phishing. A cross-device flow onl
 
 So what can we actually do today? A cross-device sign-in can't be fully bound, but we can be honest about it. When you sign in, the website is told which flow happened (in the `acr` claim for example). It can then refuse cross-device sign-ins, or only allow same-device sign-ins from the start.
 
-The real fix is proximity, and this is what the Digital Credentials API does. With it, the website asks the browser, which asks the operating system, which shows the wallet. Cross-device, the phone and the computer set up a tunnel and prove they're near each other over Bluetooth, using the same hybrid transport as passkeys. It's essentially the same as when you use a passkey from your phone to sign in on your laptop.
+The real fix is proximity, and this is what the [Digital Credentials API](https://www.w3.org/TR/digital-credentials/) does. With it, the website asks the browser, which asks the operating system, which shows the wallet. Cross-device, the phone and the computer set up a tunnel and prove they're near each other over Bluetooth, using the same hybrid transport as passkeys. It's essentially the same as when you use a passkey from your phone to sign in on your laptop.
 
 Proximity ensures that a relayed QR code doesn't work remotely. On top of that, it's the browser, not the page, that tells the wallet which website is asking, so the response is bound to that website. A phishing site can't just forward it. At the moment of writing, the API [has shipped](https://caniuse.com/wf-digital-credentials) in Chrome, Edge and Safari, but not yet in Firefox, where it's still behind a flag. Safari only supports mdoc credentials for now.
 
