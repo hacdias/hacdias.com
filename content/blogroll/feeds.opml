@@ -38,6 +38,7 @@
       <outline xmlUrl="https://max-inden.de/index.xml" text="Max Inden" htmlUrl="https://max-inden.de/" type="rss"></outline>
       <outline xmlUrl="https://mtlynch.io/index.xml" text="Michael Lynch" htmlUrl="https://mtlynch.io/" type="rss"></outline>
       <outline xmlUrl="https://mikestone.me/feed.xml" text="Mike Stone" htmlUrl="https://mikestone.me/" type="rss"></outline>
+      <outline xmlUrl="https://nchagnet.eu/rss.xml" text="Nicolas Chagnet" htmlUrl="https://nchagnet.eu" type="rss"></outline>
       <outline xmlUrl="https://niqwithq.com/feed.xml" text="Niq" htmlUrl="https://niqwithq.com" type="rss"></outline>
       <outline xmlUrl="https://pbanos.substack.com/feed" text="Panagiotis Banos" htmlUrl="https://pbanos.substack.com" type="rss"></outline>
       <outline xmlUrl="https://paulstamatiou.com/posts.xml" text="Paul Stamatiou" htmlUrl="https://paulstamatiou.com" type="rss"></outline>
@@ -53,6 +54,7 @@
       <outline xmlUrl="https://simonsafar.com/index.xml" text="Simon Safar" htmlUrl="https://simonsafar.com" type="rss"></outline>
       <outline xmlUrl="https://stanislas.blog/atom.xml" text="Stanislas" htmlUrl="https://stanislas.blog/" type="rss"></outline>
       <outline xmlUrl="https://timharek.no/feed.xml" text="Tim Hårek" htmlUrl="https://timharek.no" type="rss"></outline>
+      <outline xmlUrl="https://timomeh.de/posts/feed.json" text="Timo Mämecke" htmlUrl="https://timomeh.de/" type="rss"></outline>
       <outline xmlUrl="https://macwright.com/rss.xml" text="Tom MacWright" htmlUrl="https://macwright.com" type="rss"></outline>
       <outline xmlUrl="https://vhbelvadi.com/rss" text="V.H. Belvadi" htmlUrl="https://vhbelvadi.com" type="rss"></outline>
       <outline xmlUrl="https://vmx.cx/cgi-bin/blog/index.cgi/feed/" text="Volker Mische" htmlUrl="http://vmx.cx/cgi-bin/blog/index.cgi" type="rss"></outline>

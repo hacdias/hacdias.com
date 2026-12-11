@@ -166,6 +166,11 @@
       "feed": "https://mikestone.me/feed.xml"
     },
     {
+      "title": "Nicolas Chagnet",
+      "site": "https://nchagnet.eu",
+      "feed": "https://nchagnet.eu/rss.xml"
+    },
+    {
       "title": "Niq",
       "site": "https://niqwithq.com",
       "feed": "https://niqwithq.com/feed.xml"
@@ -239,6 +244,11 @@
       "title": "Tim Hårek",
       "site": "https://timharek.no",
       "feed": "https://timharek.no/feed.xml"
+    },
+    {
+      "title": "Timo Mämecke",
+      "site": "https://timomeh.de/",
+      "feed": "https://timomeh.de/posts/feed.json"
     },
     {
       "title": "Tom MacWright",
