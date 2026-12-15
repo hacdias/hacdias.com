@@ -41,8 +41,6 @@ og:
 		-fill "#1a1a1a" -font assets/fonts/Inter-ExtraBold.ttf -pointsize 74 -kerning -1.85 -annotate +512+248 "Henrique Dias" -kerning 0 \
 		-fill "#6b6560" -font assets/fonts/Inter-Regular.ttf -pointsize 30 \
 		-annotate +512+328 "Software engineer passionate about open" -annotate +512+376 "source, web technology, and user agency." \
-		-fill "#2f9e442e" -draw "circle 520,544 520,530" -fill "#2f9e44" -draw "circle 520,544 520,536" \
-		-font assets/fonts/Inter-Bold.ttf -pointsize 28 -annotate +542+554 "Open to Work" \
 		-quality 95 -strip assets/og/home.jpg
 	rm /tmp/og-avatar.png
 

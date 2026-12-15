@@ -395,23 +395,6 @@ summary {
   grid-area: contacts;
 }
 
-.available {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4em;
-  color: #2f9e44;
-  font-weight: 700;
-}
-
-.available .dot {
-  flex-shrink: 0;
-  width: 0.5em;
-  height: 0.5em;
-  border-radius: 50%;
-  background: #2f9e44;
-  animation: available-pulse 2.4s ease-out infinite;
-}
-
 #navbar {
   grid-area: nav;
   border-block: var(--border);
@@ -982,10 +965,6 @@ figure,
     --h-b: hsl(92 38% 63%);
     --h-c: hsl(205 55% 70%);
   }
-
-  .available .dot {
-    background: #40c057;
-  }
 }
 
 @media screen and (max-width: 50rem) {
@@ -1116,22 +1095,4 @@ figure,
 
 @page {
   margin: 1cm;
-}
-
-@keyframes available-pulse {
-  0% {
-    box-shadow: 0 0 0 0 rgb(47 158 68 / 0.4);
-  }
-  70% {
-    box-shadow: 0 0 0 0.3em rgb(47 158 68 / 0);
-  }
-  100% {
-    box-shadow: 0 0 0 0 rgb(47 158 68 / 0);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .available .dot {
-    animation: none;
-  }
 }
