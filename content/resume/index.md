@@ -14,7 +14,7 @@ description: My resume.
 
 </div>
 
-Senior Software Engineer building open source systems and products in Go and TypeScript. Spent six and a half years at Protocol Labs on IPFS, from high-traffic Go services to a widely used desktop app. Created File Browser (35K+ GitHub stars, 100M+ downloads). Now building digital identity products.
+Software Engineer building open source systems and products in Go and TypeScript. Spent six and a half years at Protocol Labs on IPFS, from high-traffic HTTP services to a widely used desktop app. Then two and a half years building digital identity products in a young, ever-changing ecosystem. Created File Browser (35K+ GitHub stars, 100M+ downloads).
 
 ## Experience {#experience}
 
