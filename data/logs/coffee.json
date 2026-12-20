@@ -1,5 +1,18 @@
 [
   {
+    "name": "Banana Pirate Rum",
+    "origin": "Gedeb, Lalesa, Ethiopia",
+    "roast": "Medium",
+    "process": "9 Day Anaerobic Natural",
+    "variety": "Heirloom",
+    "roaster": {
+      "name": "Sprout Coffee Roasters",
+      "location": "Eindhoven, NL",
+      "website": "https://sproutcoffeeroasters.art/"
+    },
+    "date": "2026-12-19"
+  },
+  {
     "name": "Arabica Roasted Butter",
     "origin": "Cầu Đất, Đà Lạt, Vietnam",
     "roast": "Roasted butter",
@@ -22,6 +35,7 @@
       "location": "Hà Nội, VN",
       "website": ""
     },
+    "rating": 6,
     "date": "2026-12-02"
   },
   {
