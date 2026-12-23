@@ -7,6 +7,10 @@ tags:
   - work
   - reflections
   - milestones
+syndication:
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/app.bsky.feed.post/3n5cyncje22hc
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/site.standard.document/3n5cyncje22hc
+  - https://fosstodon.org/@hacdias/117834365258934560
 ---
 
 After a few months of [looking for a new job](/2026/11/04/next-role/), I'm glad that the search has come to an end. As promised multiple times before, this is the round-up with some stats on what it looked like for me: how many applications, rejections, etc., but also what surprised me.
