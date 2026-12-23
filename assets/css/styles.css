@@ -27,6 +27,8 @@
   --h-b: hsl(95 40% 30%);
   --h-c: hsl(205 50% 36%);
 
+  --snow: hsl(210 30% 72%);
+
   /* Spacings */
   --s3: 2rem;
   --s2: 1rem;
@@ -949,6 +951,36 @@ figure,
   outline-offset: 2px;
 }
 
+#snow {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 9998; /* Below #preview. */
+}
+
+#snow span {
+  position: absolute;
+  top: -1rem;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: var(--snow);
+  animation: snow linear infinite;
+}
+
+@keyframes snow {
+  to {
+    transform: translate(var(--drift), calc(100vh + 2rem));
+  }
+}
+
+@media (prefers-reduced-motion: reduce), print {
+  #snow {
+    display: none;
+  }
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --c-h: 16;
@@ -964,6 +996,8 @@ figure,
 
     --h-b: hsl(92 38% 63%);
     --h-c: hsl(205 55% 70%);
+
+    --snow: hsl(30 15% 92%);
   }
 }
 

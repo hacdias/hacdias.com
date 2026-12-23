@@ -48,6 +48,30 @@ function addEmoji() {
   }
 }
 
+function addSnow() {
+  const today = new Date()
+  const month = today.getMonth() + 1
+  const day = today.getDate()
+  if (!((month === 12 && day >= 20) || (month === 1 && day <= 2))) return
+
+  const snow = document.createElement('div')
+  snow.id = 'snow'
+  snow.ariaHidden = 'true'
+  for (let i = 0; i < 50; i++) {
+    const flake = document.createElement('span')
+    const duration = 8 + Math.random() * 10
+    flake.style.cssText = `
+      left: ${Math.random() * 100}%;
+      opacity: ${0.4 + Math.random() * 0.6};
+      --size: ${2 + Math.random() * 4}px;
+      --drift: ${Math.random() * 80 - 40}px;
+      animation-duration: ${duration}s;
+      animation-delay: -${Math.random() * duration}s;` // Negative, so flakes start mid-fall
+    snow.appendChild(flake)
+  }
+  document.body.appendChild(snow)
+}
+
 function parseEmojis() {
   twemoji.parse(document.body, {
     base: 'https://media.hacdias.com/emoji/17.0.3/',
@@ -298,6 +322,7 @@ document.addEventListener('DOMContentLoaded', () => {
   addEmoji()
   parseEmojis()
   setupPreview()
+  addSnow()
 })
 
 console.log(
