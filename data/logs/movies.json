@@ -1,9 +1,13 @@
 [
   {
+    "name": "A Dog's Perfect Christmas",
+    "date": "2026-12-23T22:08:00+01:00",
+    "rating": 6
+  },
+  {
     "name": "The Fantastic Four: First Steps",
     "date": "2026-12-22T21:45:00+01:00",
-    "rating": 8,
-    "location": "Home"
+    "rating": 8
   },
   {
     "name": "Thunderbolts*",
