@@ -15,9 +15,6 @@
         (images.Text (printf "+%d" (sub $n 3)) (dict "font" (resources.Get "fonts/Inter-Bold.ttf") "size" 80 "color" "#ffffff" "x" (div $w 2) "y" 196 "alignx" "center"))
       }}
     {{- end }}
-    {{- /* Hugo keys a processed image differently once it's read back from the
-      cache, so overlay a copy to keep the card's key stable between builds. */}}
-    {{- $tile = resources.FromString (printf "og/%s" (path.Base $tile.RelPermalink)) $tile.Content }}
     {{- $filters = $filters | append (images.Overlay $tile (mul $i (add $w 6)) 0) }}
   {{- else }}
     {{- $ok = false }}

@@ -142,3 +142,7 @@ printPathWarnings = true
 [services]
   [services.rss]
     limit = 10
+
+[module]
+  [module.hugoVersion]
+    min = '0.169.0'
