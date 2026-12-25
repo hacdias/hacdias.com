@@ -39,7 +39,7 @@ Last [December](/2024/12/31/recently/), I made this dessert for a work event and
 1. Cook the rice in a 1:3 proportion of rice to water, along with the lemon peel, the butter (🌱 plant-based margarine), the cinnamon stick and the salt. Cook until there's almost no water.
 2. Turn off the heat and let the rice rest for around 20 minutes.
 3. On medium heat, add the whole milk (🌱 barista almond milk) gradually to the rice and continuously stir, as if it were a risotto. The milk should be warm before adding it to the rice.
-4. When it's well cooked and creamy, add the sugar and stir well. 
+4. When it's well cooked and creamy, add the sugar and stir well. Then, remove the lemon peel and the cinnamon stick.
 5. If using eggs: turn the heat to low for 1 or 2 minutes and add the eggs. Stir very well.
 6. Pour into serving dishes and garnish with cinnamon.
 
