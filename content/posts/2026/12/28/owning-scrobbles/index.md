@@ -1,13 +1,17 @@
 ---
-title: "Owning My Scrobbles: From Last.fm to Teal.fm"
+title: 'Owning My Scrobbles: From Last.fm to Teal.fm'
 date: 2026-12-28T13:17:58+01:00
 categories:
   - writings
 tags:
-  - at-protocol
+  - at protocol
   - self-hosting
   - tracking
-  - user-agency
+  - user agency
+syndication:
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/app.bsky.feed.post/3n5q4p2amg2ji
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/site.standard.document/3n5q4p2amg2ji
+  - https://fosstodon.org/@hacdias/117863916795583476
 ---
 
 I've been a user of [Last.fm](https://www.last.fm) since 2012. Well, a "user" is an overstatement since I only created an account then. I only started scrobbling 8 years later, in 2020. Since then, I've been using the service's free API to back up my data regularly. Unfortunately, the part of the API I need for that is [no longer available](https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030) for free users.
@@ -30,4 +34,4 @@ In addition, I had had a few oopsies with Last.fm in the past where the Spotify 
 
 With both CSVs at hand, I just had to [import them](https://docs.multi-scrobbler.app/transfer/importing/) via the "Jobs" page of Multi Scrobbler. There you can import the data from the CSV and choose which client to scrobble to. Scrobbles are being imported as I write. Over 107k scrobbles have been imported, and there are some 16k more to go. It's taking a while because there's [rate limiting](https://docs.bsky.app/docs/advanced-guides/rate-limits) on the PDS side, so I can't just import it all in one go.
 
-I think the next step might be to self-host my PDS. But I'm not ready for that yet!
+I think the next step might be to self-host my PDS, but I'm not ready for that yet. In the meantime, feel free to head over to my [Teal.fm profile](https://teal.fm/profile/hacdias.com) and see what I've been listening to!
