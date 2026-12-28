@@ -16,6 +16,7 @@ This page is inspired in the [uses.tech](https://uses.tech/) movement and its ma
 - **Earphones** <span>AirPods Pro (2nd Gen)</span>
 - **e-Reader** <span>[Kobo Clara BW](/2022/06/16/few-weeks-with-kobo/)</span>
 - **Console** <span>Nintendo Switch, PlayStation 5</span>
+- **Home Server** <span>Raspberry Pi</span>
 - **Tracking Device** <span>AirTags</span>
 - **Auth Device** <span>YubiKeys for 2FA and SSH</span>
 - **Wallet** <span>Secrid</span>
@@ -78,13 +79,14 @@ The list below contains some of my favorite software, or software that I use on 
 - **Reminders** <span>Apple Reminders</span>
 - **Calendar** <span>Apple Calendar (Fastmail)</span>
 - **Contacts** <span>Apple Contacts (Fastmail)</span>
-- **RSS Service** <span>[Miniflux](https://miniflux.app/)</span>
-- **RSS Client** <span>[NetNewsWire](https://netnewswire.com/) (iOS)</span>
+- **RSS Service** <span>[Miniflux](https://miniflux.app/) (self-hosted)</span>
+- **RSS Client** <span>[NetNewsWire](https://netnewswire.com/)</span>
 - **Cloud File Storage** <span>iCloud, Google Drive</span>
+- **Backups** <span>[Arq](https://www.arqbackup.com/) on macOS, [Restic](https://restic.net/) on servers</span>
 - **Photo Management** <span>Apple Photos, file system for RAW</span>
 - **Browser** <span>Chrome on macOS, Safari on iOS</span>
 - **Chat** <span>Signal, WhatsApp, Telegram</span>
-- **Bookmarks** <span>Browser, Linkding</span>
+- **Bookmarks** <span>Browser, [Linkding](https://linkding.link/) (self-hosted)</span>
 - **Read It Later** <span>Apple Reminders</span>
 - **Shopping Lists** <span>Apple Reminders</span>
 - **Documents** <span>Markdown</span>
@@ -94,10 +96,13 @@ The list below contains some of my favorite software, or software that I use on 
 - **Password Manager** <span>[1Password](https://1password.com/)</span>
 - **Weather** <span>Apple Weather, [Buienradar](https://www.buienradar.nl/)</span>
 - **Code Editor** <span>[Visual Studio Code](https://code.visualstudio.com/) and [Neovim](https://neovim.io/)</span>
-- **Terminal** <span>[iTerm](https://iterm2.com/), but trying out [Rex](https://www.superlogical.com/), with [zsh](https://en.wikipedia.org/wiki/Z_shell) and [oh my zsh](https://ohmyz.sh/) - see my [dotfiles](https://github.com/hacdias/dotfiles)</span>
+- **AI** <span>[Claude](https://claude.ai/)</span>
+- **Terminal** <span>[Rex](https://www.superlogical.com/) with [zsh](https://en.wikipedia.org/wiki/Z_shell), [oh my zsh](https://ohmyz.sh/) and [Starship](https://starship.rs/) - see my [dotfiles](https://github.com/hacdias/dotfiles)</span>
 - **Launcher** <span>[Raycast](https://www.raycast.com/)</span>
 - **Operating System** <span>macOS, iOS, Linux (Alpine usually)</span>
 - **Web Server** <span>[Caddy](https://caddyserver.com/)</span>
 - **Hosting Provider** <span>[Hetzner](https://www.hetzner.com/)</span>
+- **Git Hosting** <span>[GitHub](https://github.com/hacdias), self-hosted [Tangled](https://tangled.org/hacdias.com) knot</span>
 - **Domain Registrars** <span>[Porkbun](https://porkbun.com)</span>
+- **VPN** <span>[NetBird](https://netbird.io/)</span>
 {.tb}
