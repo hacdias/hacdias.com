@@ -1,5 +1,14 @@
 [
   {
+    "name": "Club Kid",
+    "date": "2026-12-28T15:20:00+01:00",
+    "rating": 9,
+    "location": "Natlab",
+    "room": "The Tube",
+    "row": "B",
+    "seat": "4"
+  },
+  {
     "name": "In a Holidaze",
     "date": "2026-12-25T22:04:00+01:00",
     "rating": 6
