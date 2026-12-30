@@ -1,5 +1,13 @@
 [
   {
+    "name": "Dune: Part Three",
+    "date": "2026-12-29T16:00:00+01:00",
+    "rating": 8,
+    "location": "Pathé Eindhoven",
+    "row": "8",
+    "seat": "22"
+  },
+  {
     "name": "Club Kid",
     "date": "2026-12-28T15:20:00+01:00",
     "rating": 9,
