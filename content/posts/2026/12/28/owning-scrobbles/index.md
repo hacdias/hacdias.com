@@ -24,7 +24,7 @@ I looked into possible alternatives in the ATmosphere, that is, built on the [AT
 
 As you might've deduced, Teal.fm is not a scrobbler. For that, I chose to self-host [Multi Scrobbler](https://multi-scrobbler.app/). It looked like a good app that could be used to both import all the historical data from Last.fm and continue scrobbling from Spotify to Teal.fm.
 
-Setup was reasonably easy. I just had to create a developer account on [Spotify](https://docs.multi-scrobbler.app/configuration/sources/spotify/), generate an [app password](https://docs.multi-scrobbler.app/configuration/clients/tealfm/) for my [Atmosphere account](https://atmosphereaccount.com) and install Multi Scrobbler. It runs on my VPN (using [NetBird](https://netbird.io)) so that only I have access.
+Setup was reasonably easy. I just had to create a developer account on [Spotify](https://docs.multi-scrobbler.app/configuration/sources/spotify/), generate an [app password](https://docs.multi-scrobbler.app/configuration/clients/tealfm/) for my [Atmosphere account](https://atmosphereaccount.com) and install Multi Scrobbler. It runs on my VPN (using [Netbird](https://netbird.io)) so that only I have access.
 
 If you're thinking about doing a similar setup, don't forget to use the [MusicBrainz Transformer](https://docs.multi-scrobbler.app/configuration/transforms/musicbrainz/) in order to enhance the data from Spotify. By using this transformer, [MusicBrainz IDs](https://musicbrainz.org/doc/MusicBrainz_Identifier) can be added to the scrobble data, allowing for richer metadata and potentially a nicer display.
 

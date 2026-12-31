@@ -74,7 +74,7 @@ Besides the fact that I had to look for a new job, 2026 was also marked by a cha
 
 In general, I'm quite happy with how coding agents have been helping me be productive, debug, and plan. The important thing to always keep in mind is that it is always my responsibility. It's important that I understand every single change that happens. It's easy to get carried away, so this is just a small thing to keep in mind.
 
-**In 2027**, I'm starting a new adventure at [NetBird](https://netbird.io/). I am really excited for the opportunity to work with the team on this open-source VPN product. It sits perfectly within the topics I'm interested in, and I feel like the team cares a lot about it. I'm hoping this will be a journey for many years!
+**In 2027**, I'm starting a new adventure at [Netbird](https://netbird.io/). I am really excited for the opportunity to work with the team on this open-source VPN product. It sits perfectly within the topics I'm interested in, and I feel like the team cares a lot about it. I'm hoping this will be a journey for many years!
 
 ---
 
