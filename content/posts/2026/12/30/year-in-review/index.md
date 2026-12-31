@@ -11,10 +11,10 @@ tags:
   - health
   - work
   - dutch
-  - housing
-  - swimming
-  - driving
-  - file browser
+syndication:
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/app.bsky.feed.post/3n5vmo2afy2ed
+  - at://did:plc:xsx3bphrwkgeo3qnfjhzmdra/site.standard.document/3n5vmo2afy2ed
+  - https://fosstodon.org/@hacdias/117876278611591333
 ---
 
 December is now coming to an end, and so is this year. In contrast to the [previous year](/2025/12/31/year-in-review/), it has been quite a busy month. However, just like the previous two years, I still think that 2026 was quite a year of change. Many things happened in my life that changed it in one way or another. Just like last year, I'm skipping December's review and jumping straight into the year's review!
